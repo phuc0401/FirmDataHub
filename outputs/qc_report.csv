@@ -1,0 +1,129 @@
+stockcode,fiscal_year,field_name,status,message
+PVI,2020.0,foreign_ownership,ok,Valid
+PVI,2020.0,total_share_outstanding,ok,Valid
+PVI,2020.0,total_assets,ok,Valid
+PVI,2020.0,market_value_of_equity,error,Missing data for check
+PVI,2021.0,foreign_ownership,ok,Valid
+PVI,2021.0,total_share_outstanding,ok,Valid
+PVI,2021.0,total_assets,ok,Valid
+PVI,2021.0,market_value_of_equity,error,Missing data for check
+PVI,2022.0,foreign_ownership,ok,Valid
+PVI,2022.0,total_share_outstanding,ok,Valid
+PVI,2022.0,total_assets,ok,Valid
+PVI,2022.0,market_value_of_equity,error,Missing data for check
+PVI,2023.0,foreign_ownership,ok,Valid
+PVI,2023.0,total_share_outstanding,ok,Valid
+PVI,2023.0,total_assets,ok,Valid
+PVI,2023.0,market_value_of_equity,error,Missing data for check
+PVI,2024.0,foreign_ownership,ok,Valid
+PVI,2024.0,total_share_outstanding,ok,Valid
+PVI,2024.0,total_assets,ok,Valid
+PVI,2024.0,market_value_of_equity,error,Missing data for check
+BIC,2020.0,foreign_ownership,ok,Valid
+BIC,2020.0,total_share_outstanding,ok,Valid
+BIC,2020.0,total_assets,ok,Valid
+BIC,2020.0,market_value_of_equity,error,Missing data for check
+BIC,2021.0,foreign_ownership,ok,Valid
+BIC,2021.0,total_share_outstanding,ok,Valid
+BIC,2021.0,total_assets,ok,Valid
+BIC,2021.0,market_value_of_equity,error,Missing data for check
+BIC,2022.0,foreign_ownership,ok,Valid
+BIC,2022.0,total_share_outstanding,ok,Valid
+BIC,2022.0,total_assets,ok,Valid
+BIC,2022.0,market_value_of_equity,error,Missing data for check
+BIC,2023.0,foreign_ownership,ok,Valid
+BIC,2023.0,total_share_outstanding,ok,Valid
+BIC,2023.0,total_assets,ok,Valid
+BIC,2023.0,market_value_of_equity,error,Missing data for check
+BIC,2024.0,foreign_ownership,ok,Valid
+BIC,2024.0,total_share_outstanding,ok,Valid
+BIC,2024.0,total_assets,ok,Valid
+BIC,2024.0,market_value_of_equity,error,Missing data for check
+,,foreign_ownership,ok,Valid
+,,total_share_outstanding,error,Must be > 0
+,,total_assets,ok,Valid
+,,market_value_of_equity,error,Missing data for check
+SSI,2020.0,foreign_ownership,ok,Valid
+SSI,2020.0,total_share_outstanding,ok,Valid
+SSI,2020.0,total_assets,ok,Valid
+SSI,2020.0,market_value_of_equity,error,Missing data for check
+SSI,2021.0,foreign_ownership,ok,Valid
+SSI,2021.0,total_share_outstanding,ok,Valid
+SSI,2021.0,total_assets,ok,Valid
+SSI,2021.0,market_value_of_equity,error,Missing data for check
+SSI,2022.0,foreign_ownership,ok,Valid
+SSI,2022.0,total_share_outstanding,ok,Valid
+SSI,2022.0,total_assets,ok,Valid
+SSI,2022.0,market_value_of_equity,error,Missing data for check
+SSI,2023.0,foreign_ownership,ok,Valid
+SSI,2023.0,total_share_outstanding,ok,Valid
+SSI,2023.0,total_assets,ok,Valid
+SSI,2023.0,market_value_of_equity,error,Missing data for check
+SSI,2024.0,foreign_ownership,ok,Valid
+SSI,2024.0,total_share_outstanding,ok,Valid
+SSI,2024.0,total_assets,ok,Valid
+SSI,2024.0,market_value_of_equity,error,Missing data for check
+KHG,2020.0,foreign_ownership,ok,Valid
+KHG,2020.0,total_share_outstanding,ok,Valid
+KHG,2020.0,total_assets,ok,Valid
+KHG,2020.0,market_value_of_equity,error,Missing data for check
+KHG,2021.0,foreign_ownership,ok,Valid
+KHG,2021.0,total_share_outstanding,ok,Valid
+KHG,2021.0,total_assets,ok,Valid
+KHG,2021.0,market_value_of_equity,error,Missing data for check
+KHG,2022.0,foreign_ownership,ok,Valid
+KHG,2022.0,total_share_outstanding,ok,Valid
+KHG,2022.0,total_assets,ok,Valid
+KHG,2022.0,market_value_of_equity,error,Missing data for check
+KHG,2023.0,foreign_ownership,ok,Valid
+KHG,2023.0,total_share_outstanding,ok,Valid
+KHG,2023.0,total_assets,ok,Valid
+KHG,2023.0,market_value_of_equity,error,Missing data for check
+KHG,2024.0,foreign_ownership,ok,Valid
+KHG,2024.0,total_share_outstanding,ok,Valid
+KHG,2024.0,total_assets,ok,Valid
+KHG,2024.0,market_value_of_equity,error,Missing data for check
+,,foreign_ownership,ok,Valid
+,,total_share_outstanding,error,Must be > 0
+,,total_assets,ok,Valid
+,,market_value_of_equity,error,Missing data for check
+BSR,2020.0,foreign_ownership,ok,Valid
+BSR,2020.0,total_share_outstanding,ok,Valid
+BSR,2020.0,total_assets,ok,Valid
+BSR,2020.0,market_value_of_equity,error,Missing data for check
+BSR,2021.0,foreign_ownership,ok,Valid
+BSR,2021.0,total_share_outstanding,ok,Valid
+BSR,2021.0,total_assets,ok,Valid
+BSR,2021.0,market_value_of_equity,error,Missing data for check
+BSR,2022.0,foreign_ownership,ok,Valid
+BSR,2022.0,total_share_outstanding,ok,Valid
+BSR,2022.0,total_assets,ok,Valid
+BSR,2022.0,market_value_of_equity,error,Missing data for check
+BSR,2023.0,foreign_ownership,ok,Valid
+BSR,2023.0,total_share_outstanding,ok,Valid
+BSR,2023.0,total_assets,ok,Valid
+BSR,2023.0,market_value_of_equity,error,Missing data for check
+BSR,2024.0,foreign_ownership,ok,Valid
+BSR,2024.0,total_share_outstanding,ok,Valid
+BSR,2024.0,total_assets,ok,Valid
+BSR,2024.0,market_value_of_equity,error,Missing data for check
+FRT,2020.0,foreign_ownership,ok,Valid
+FRT,2020.0,total_share_outstanding,ok,Valid
+FRT,2020.0,total_assets,ok,Valid
+FRT,2020.0,market_value_of_equity,error,Missing data for check
+FRT,2021.0,foreign_ownership,ok,Valid
+FRT,2021.0,total_share_outstanding,ok,Valid
+FRT,2021.0,total_assets,ok,Valid
+FRT,2021.0,market_value_of_equity,error,Missing data for check
+FRT,2022.0,foreign_ownership,ok,Valid
+FRT,2022.0,total_share_outstanding,ok,Valid
+FRT,2022.0,total_assets,ok,Valid
+FRT,2022.0,market_value_of_equity,error,Missing data for check
+FRT,2023.0,foreign_ownership,ok,Valid
+FRT,2023.0,total_share_outstanding,ok,Valid
+FRT,2023.0,total_assets,ok,Valid
+FRT,2023.0,market_value_of_equity,error,Missing data for check
+FRT,2024.0,foreign_ownership,ok,Valid
+FRT,2024.0,total_share_outstanding,ok,Valid
+FRT,2024.0,total_assets,ok,Valid
+FRT,2024.0,market_value_of_equity,error,Missing data for check
