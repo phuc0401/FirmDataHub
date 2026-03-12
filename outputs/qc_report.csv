@@ -1,21 +1,21 @@
 stockcode,fiscal_year,field_name,status,message
-BHN,2020,foreign_ownership,error,Must be between 0 and 1
+BHN,2020,foreign_ownership,ok,Valid
 BHN,2020,total_share_outstanding,ok,Valid
 BHN,2020,total_assets,ok,Valid
 BHN,2020,market_value_of_equity,error,Missing data for check
-BHN,2021,foreign_ownership,error,Must be between 0 and 1
+BHN,2021,foreign_ownership,ok,Valid
 BHN,2021,total_share_outstanding,ok,Valid
 BHN,2021,total_assets,ok,Valid
 BHN,2021,market_value_of_equity,error,Missing data for check
-BHN,2022,foreign_ownership,error,Must be between 0 and 1
+BHN,2022,foreign_ownership,ok,Valid
 BHN,2022,total_share_outstanding,ok,Valid
 BHN,2022,total_assets,ok,Valid
 BHN,2022,market_value_of_equity,error,Missing data for check
-BHN,2023,foreign_ownership,error,Must be between 0 and 1
+BHN,2023,foreign_ownership,ok,Valid
 BHN,2023,total_share_outstanding,ok,Valid
 BHN,2023,total_assets,ok,Valid
 BHN,2023,market_value_of_equity,error,Missing data for check
-BHN,2024,foreign_ownership,error,Must be between 0 and 1
+BHN,2024,foreign_ownership,ok,Valid
 BHN,2024,total_share_outstanding,ok,Valid
 BHN,2024,total_assets,ok,Valid
 BHN,2024,market_value_of_equity,error,Missing data for check
@@ -39,123 +39,123 @@ PDN,2024,foreign_ownership,ok,Valid
 PDN,2024,total_share_outstanding,ok,Valid
 PDN,2024,total_assets,ok,Valid
 PDN,2024,market_value_of_equity,error,Missing data for check
-CTD,2020,foreign_ownership,error,Must be between 0 and 1
+CTD,2020,foreign_ownership,ok,Valid
 CTD,2020,total_share_outstanding,ok,Valid
 CTD,2020,total_assets,ok,Valid
 CTD,2020,market_value_of_equity,error,Missing data for check
-CTD,2021,foreign_ownership,error,Must be between 0 and 1
+CTD,2021,foreign_ownership,ok,Valid
 CTD,2021,total_share_outstanding,ok,Valid
 CTD,2021,total_assets,ok,Valid
 CTD,2021,market_value_of_equity,error,Missing data for check
-CTD,2022,foreign_ownership,error,Must be between 0 and 1
+CTD,2022,foreign_ownership,ok,Valid
 CTD,2022,total_share_outstanding,ok,Valid
 CTD,2022,total_assets,ok,Valid
 CTD,2022,market_value_of_equity,error,Missing data for check
-CTD,2023,foreign_ownership,error,Must be between 0 and 1
+CTD,2023,foreign_ownership,ok,Valid
 CTD,2023,total_share_outstanding,ok,Valid
 CTD,2023,total_assets,ok,Valid
 CTD,2023,market_value_of_equity,error,Missing data for check
-CTD,2024,foreign_ownership,error,Must be between 0 and 1
+CTD,2024,foreign_ownership,ok,Valid
 CTD,2024,total_share_outstanding,ok,Valid
 CTD,2024,total_assets,ok,Valid
 CTD,2024,market_value_of_equity,error,Missing data for check
-GEX,2020,foreign_ownership,error,Must be between 0 and 1
+GEX,2020,foreign_ownership,ok,Valid
 GEX,2020,total_share_outstanding,ok,Valid
 GEX,2020,total_assets,ok,Valid
 GEX,2020,market_value_of_equity,error,Missing data for check
-GEX,2021,foreign_ownership,error,Must be between 0 and 1
+GEX,2021,foreign_ownership,ok,Valid
 GEX,2021,total_share_outstanding,ok,Valid
 GEX,2021,total_assets,ok,Valid
 GEX,2021,market_value_of_equity,error,Missing data for check
-GEX,2022,foreign_ownership,error,Must be between 0 and 1
+GEX,2022,foreign_ownership,ok,Valid
 GEX,2022,total_share_outstanding,ok,Valid
 GEX,2022,total_assets,ok,Valid
 GEX,2022,market_value_of_equity,error,Missing data for check
-GEX,2023,foreign_ownership,error,Must be between 0 and 1
+GEX,2023,foreign_ownership,ok,Valid
 GEX,2023,total_share_outstanding,ok,Valid
 GEX,2023,total_assets,ok,Valid
 GEX,2023,market_value_of_equity,error,Missing data for check
-GEX,2024,foreign_ownership,error,Must be between 0 and 1
+GEX,2024,foreign_ownership,ok,Valid
 GEX,2024,total_share_outstanding,ok,Valid
 GEX,2024,total_assets,ok,Valid
 GEX,2024,market_value_of_equity,error,Missing data for check
-DCL,2020,foreign_ownership,error,Must be between 0 and 1
+DCL,2020,foreign_ownership,ok,Valid
 DCL,2020,total_share_outstanding,ok,Valid
 DCL,2020,total_assets,ok,Valid
 DCL,2020,market_value_of_equity,error,Missing data for check
-DCL,2021,foreign_ownership,error,Must be between 0 and 1
+DCL,2021,foreign_ownership,ok,Valid
 DCL,2021,total_share_outstanding,ok,Valid
 DCL,2021,total_assets,ok,Valid
 DCL,2021,market_value_of_equity,error,Missing data for check
-DCL,2022,foreign_ownership,error,Must be between 0 and 1
+DCL,2022,foreign_ownership,ok,Valid
 DCL,2022,total_share_outstanding,ok,Valid
 DCL,2022,total_assets,ok,Valid
 DCL,2022,market_value_of_equity,error,Missing data for check
-DCL,2023,foreign_ownership,error,Must be between 0 and 1
+DCL,2023,foreign_ownership,ok,Valid
 DCL,2023,total_share_outstanding,ok,Valid
 DCL,2023,total_assets,ok,Valid
 DCL,2023,market_value_of_equity,error,Missing data for check
-DCL,2024,foreign_ownership,error,Must be between 0 and 1
+DCL,2024,foreign_ownership,ok,Valid
 DCL,2024,total_share_outstanding,ok,Valid
 DCL,2024,total_assets,ok,Valid
 DCL,2024,market_value_of_equity,error,Missing data for check
-ASM,2020,foreign_ownership,error,Must be between 0 and 1
+ASM,2020,foreign_ownership,ok,Valid
 ASM,2020,total_share_outstanding,ok,Valid
 ASM,2020,total_assets,ok,Valid
 ASM,2020,market_value_of_equity,error,Missing data for check
-ASM,2021,foreign_ownership,error,Must be between 0 and 1
+ASM,2021,foreign_ownership,ok,Valid
 ASM,2021,total_share_outstanding,ok,Valid
 ASM,2021,total_assets,ok,Valid
 ASM,2021,market_value_of_equity,error,Missing data for check
-ASM,2022,foreign_ownership,error,Must be between 0 and 1
+ASM,2022,foreign_ownership,ok,Valid
 ASM,2022,total_share_outstanding,ok,Valid
 ASM,2022,total_assets,ok,Valid
 ASM,2022,market_value_of_equity,error,Missing data for check
-ASM,2023,foreign_ownership,error,Must be between 0 and 1
+ASM,2023,foreign_ownership,ok,Valid
 ASM,2023,total_share_outstanding,ok,Valid
 ASM,2023,total_assets,ok,Valid
 ASM,2023,market_value_of_equity,error,Missing data for check
-ASM,2024,foreign_ownership,error,Must be between 0 and 1
+ASM,2024,foreign_ownership,ok,Valid
 ASM,2024,total_share_outstanding,ok,Valid
 ASM,2024,total_assets,ok,Valid
 ASM,2024,market_value_of_equity,error,Missing data for check
-DVP,2020,foreign_ownership,error,Must be between 0 and 1
+DVP,2020,foreign_ownership,ok,Valid
 DVP,2020,total_share_outstanding,ok,Valid
 DVP,2020,total_assets,ok,Valid
 DVP,2020,market_value_of_equity,error,Missing data for check
-DVP,2021,foreign_ownership,error,Must be between 0 and 1
+DVP,2021,foreign_ownership,ok,Valid
 DVP,2021,total_share_outstanding,ok,Valid
 DVP,2021,total_assets,ok,Valid
 DVP,2021,market_value_of_equity,error,Missing data for check
-DVP,2022,foreign_ownership,error,Must be between 0 and 1
+DVP,2022,foreign_ownership,ok,Valid
 DVP,2022,total_share_outstanding,ok,Valid
 DVP,2022,total_assets,ok,Valid
 DVP,2022,market_value_of_equity,error,Missing data for check
-DVP,2023,foreign_ownership,error,Must be between 0 and 1
+DVP,2023,foreign_ownership,ok,Valid
 DVP,2023,total_share_outstanding,ok,Valid
 DVP,2023,total_assets,ok,Valid
 DVP,2023,market_value_of_equity,error,Missing data for check
-DVP,2024,foreign_ownership,error,Must be between 0 and 1
+DVP,2024,foreign_ownership,ok,Valid
 DVP,2024,total_share_outstanding,ok,Valid
 DVP,2024,total_assets,ok,Valid
 DVP,2024,market_value_of_equity,error,Missing data for check
-TKU,2020,foreign_ownership,error,Must be between 0 and 1
+TKU,2020,foreign_ownership,ok,Valid
 TKU,2020,total_share_outstanding,ok,Valid
 TKU,2020,total_assets,ok,Valid
 TKU,2020,market_value_of_equity,error,Missing data for check
-TKU,2021,foreign_ownership,error,Must be between 0 and 1
+TKU,2021,foreign_ownership,ok,Valid
 TKU,2021,total_share_outstanding,ok,Valid
 TKU,2021,total_assets,ok,Valid
 TKU,2021,market_value_of_equity,error,Missing data for check
-TKU,2022,foreign_ownership,error,Must be between 0 and 1
+TKU,2022,foreign_ownership,ok,Valid
 TKU,2022,total_share_outstanding,ok,Valid
 TKU,2022,total_assets,ok,Valid
 TKU,2022,market_value_of_equity,error,Missing data for check
-TKU,2023,foreign_ownership,error,Must be between 0 and 1
+TKU,2023,foreign_ownership,ok,Valid
 TKU,2023,total_share_outstanding,ok,Valid
 TKU,2023,total_assets,ok,Valid
 TKU,2023,market_value_of_equity,error,Missing data for check
-TKU,2024,foreign_ownership,error,Must be between 0 and 1
+TKU,2024,foreign_ownership,ok,Valid
 TKU,2024,total_share_outstanding,ok,Valid
 TKU,2024,total_assets,ok,Valid
 TKU,2024,market_value_of_equity,error,Missing data for check
@@ -179,15 +179,15 @@ DMC,2024,foreign_ownership,ok,Valid
 DMC,2024,total_share_outstanding,ok,Valid
 DMC,2024,total_assets,ok,Valid
 DMC,2024,market_value_of_equity,error,Missing data for check
-BSR,2020,foreign_ownership,error,Must be between 0 and 1
+BSR,2020,foreign_ownership,ok,Valid
 BSR,2020,total_share_outstanding,ok,Valid
 BSR,2020,total_assets,ok,Valid
 BSR,2020,market_value_of_equity,error,Missing data for check
-BSR,2021,foreign_ownership,error,Must be between 0 and 1
+BSR,2021,foreign_ownership,ok,Valid
 BSR,2021,total_share_outstanding,ok,Valid
 BSR,2021,total_assets,ok,Valid
 BSR,2021,market_value_of_equity,error,Missing data for check
-BSR,2022,foreign_ownership,error,Must be between 0 and 1
+BSR,2022,foreign_ownership,ok,Valid
 BSR,2022,total_share_outstanding,ok,Valid
 BSR,2022,total_assets,ok,Valid
 BSR,2022,market_value_of_equity,error,Missing data for check
