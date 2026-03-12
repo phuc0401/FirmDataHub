@@ -1,8 +1,16 @@
 import pandas as pd
 import os
+from pathlib import Path
 from import_panel import safe_int, safe_float, parse_percent
 
 def qc_checks(excel_path, output_path="outputs/qc_report.csv"):
+
+    BASE_DIR = Path(__file__).resolve().parent.parent
+    output_path = BASE_DIR / output_path
+
+    # tạo folder outputs nếu chưa có
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+
     if not os.path.exists(excel_path):
         raise FileNotFoundError(f"⚠️ File không tồn tại: {excel_path}")
 
@@ -35,7 +43,7 @@ def qc_checks(excel_path, output_path="outputs/qc_report.csv"):
 
         # Total assets
         total_assets = safe_float(row['total_assets'])
-        if total_assets < 0:
+        if total_assets is not None and total_assets < 0:
             results.append([stockcode, year, "total_assets", "error", "Must be >= 0"])
         else:
             results.append([stockcode, year, "total_assets", "ok", "Valid"])
@@ -43,17 +51,33 @@ def qc_checks(excel_path, output_path="outputs/qc_report.csv"):
         # Market value equity consistency
         share_price = safe_float(row.get('share_price'))
         market_value_equity = safe_float(row.get('market_value_of_equity'))
-        if shares_outstanding and share_price:
-            calc_mve = share_price * shares_outstanding
-            if abs(market_value_equity - calc_mve) > 1e6:
-                results.append([stockcode, year, "market_value_of_equity", "error", "Does not match share_price * shares_outstanding"])
-            else:
-                results.append([stockcode, year, "market_value_of_equity", "ok", "Consistent"])
-        else:
-            results.append([stockcode, year, "market_value_of_equity", "error", "Missing data for check"])
 
-    pd.DataFrame(results, columns=["stockcode","fiscal_year","field_name","status","message"]).to_csv(output_path, index=False)
-    print(f"✅ QC check completed. Report saved at: {output_path}. Total rows: {len(results)}")
+        if shares_outstanding and share_price and market_value_equity:
+            calc_mve = share_price * shares_outstanding
+
+            if abs(market_value_equity - calc_mve) > 1e6:
+                results.append([
+                    stockcode, year, "market_value_of_equity",
+                    "error", "Does not match share_price * shares_outstanding"
+                ])
+            else:
+                results.append([
+                    stockcode, year, "market_value_of_equity",
+                    "ok", "Consistent"
+                ])
+        else:
+            results.append([
+                stockcode, year, "market_value_of_equity",
+                "error", "Missing data for check"
+            ])
+
+    pd.DataFrame(
+        results,
+        columns=["stockcode","fiscal_year","field_name","status","message"]
+    ).to_csv(output_path, index=False)
+
+    print(f"✅ QC check completed. Report saved at: {output_path}")
+    print(f"Total checks: {len(results)}")
 
 if __name__ == "__main__":
     qc_checks("d:/Project_database/GROUP_6_FirmDataHub/data/panel_2020_2024.xlsx")

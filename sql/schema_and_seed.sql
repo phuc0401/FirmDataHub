@@ -66,14 +66,13 @@ CREATE TABLE `dim_exchange` (
 ) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
-
 --
 -- Dumping data for table `dim_exchange`
 --
 
 LOCK TABLES `dim_exchange` WRITE;
 /*!40000 ALTER TABLE `dim_exchange` DISABLE KEYS */;
-INSERT INTO `dim_exchange` VALUES (1,'HOSE','Ho Chi Minh Stock Exchange'),(2,'HNX','Hanoi Stock Exchange'),(3, 'UPCOM', 'Unlisted Public Company Market');
+INSERT INTO `dim_exchange` VALUES (1,'HOSE','Ho Chi Minh Stock Exchange'),(2,'HNX','Hanoi Stock Exchange');
 /*!40000 ALTER TABLE `dim_exchange` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -135,7 +134,7 @@ CREATE TABLE `dim_industry_l2` (
 
 LOCK TABLES `dim_industry_l2` WRITE;
 /*!40000 ALTER TABLE `dim_industry_l2` DISABLE KEYS */;
-INSERT INTO `dim_industry_l2` VALUES (4,'Dầu khí'),(5,'Hàng & Dịch vụ Công nghiệp'),(6,'Hàng cá nhân & Gia dụng'),(3,'Hóa chất'),(8,'Ô tô và phụ tùng'),(1,'Tài nguyên Cơ bản'),(2,'Thực phẩm và đồ uống'),(7,'Xây dựng và Vật liệu'),(9,'Y tế'),(10, 'Bán lẻ'),(11, 'Bảo hiểm'),(12, 'Bất động sản'),(13, 'Chứng khoán');
+INSERT INTO `dim_industry_l2` VALUES (4,'Dầu khí'),(5,'Hàng & Dịch vụ Công nghiệp'),(6,'Hàng cá nhân & Gia dụng'),(3,'Hóa chất'),(8,'Ô tô và phụ tùng'),(1,'Tài nguyên Cơ bản'),(2,'Thực phẩm và đồ uống'),(7,'Xây dựng và Vật liệu'),(9,'Y tế');
 /*!40000 ALTER TABLE `dim_industry_l2` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -187,12 +186,9 @@ CREATE TABLE `fact_data_snapshot` (
   `period_to` date DEFAULT NULL,
   `fiscal_year` smallint NOT NULL,
   `source_id` smallint NOT NULL,
-  
   `version_tag` varchar(50) COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT '',
   `created_by` varchar(80) COLLATE utf8mb4_unicode_ci DEFAULT NULL,
   `created_at` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP,
-  `note` varchar(255) COLLATE utf8mb4_unicode_ci DEFAULT 'Annual Report',
-
   PRIMARY KEY (`snapshot_id`),
   UNIQUE KEY `uq_snapshot` (`snapshot_date`,`fiscal_year`,`source_id`,`version_tag`),
   KEY `fk_snapshot_source` (`source_id`),
@@ -204,14 +200,12 @@ CREATE TABLE `fact_data_snapshot` (
 -- Dumping data for table `fact_data_snapshot`
 --
 
+LOCK TABLES `fact_data_snapshot` WRITE;
+/*!40000 ALTER TABLE `fact_data_snapshot` DISABLE KEYS */;
+INSERT INTO `fact_data_snapshot` VALUES (1,'2021-01-20',NULL,NULL,2020,1,'v1','seed','2026-01-20 04:32:22'),(2,'2022-01-20',NULL,NULL,2021,1,'v1','seed','2026-01-20 04:32:22'),(3,'2023-01-20',NULL,NULL,2022,1,'v1','seed','2026-01-20 04:32:22'),(4,'2024-01-20',NULL,NULL,2023,1,'v1','seed','2026-01-20 04:32:22'),(5,'2025-01-20',NULL,NULL,2024,1,'v1','seed','2026-01-20 04:32:22'),(6,'2021-03-31',NULL,NULL,2020,2,'v1','seed','2026-01-20 04:32:22'),(7,'2022-03-31',NULL,NULL,2021,2,'v1','seed','2026-01-20 04:32:22'),(8,'2023-03-31',NULL,NULL,2022,2,'v1','seed','2026-01-20 04:32:22'),(9,'2024-03-31',NULL,NULL,2023,2,'v1','seed','2026-01-20 04:32:22'),(10,'2025-03-31',NULL,NULL,2024,2,'v1','seed','2026-01-20 04:32:22'),(11,'2021-01-05',NULL,NULL,2020,3,'v1','seed','2026-01-20 04:32:22'),(12,'2022-01-05',NULL,NULL,2021,3,'v1','seed','2026-01-20 04:32:22'),(13,'2023-01-05',NULL,NULL,2022,3,'v1','seed','2026-01-20 04:32:22'),(14,'2024-01-05',NULL,NULL,2023,3,'v1','seed','2026-01-20 04:32:22'),(15,'2025-01-05',NULL,NULL,2024,3,'v1','seed','2026-01-20 04:32:22'),(16,'2021-04-15',NULL,NULL,2020,4,'v1','seed','2026-01-20 04:32:22'),(17,'2022-04-15',NULL,NULL,2021,4,'v1','seed','2026-01-20 04:32:22'),(18,'2023-04-15',NULL,NULL,2022,4,'v1','seed','2026-01-20 04:32:22'),(19,'2024-04-15',NULL,NULL,2023,4,'v1','seed','2026-01-20 04:32:22'),(20,'2025-04-15',NULL,NULL,2024,4,'v1','seed','2026-01-20 04:32:22');
+/*!40000 ALTER TABLE `fact_data_snapshot` ENABLE KEYS */;
+UNLOCK TABLES;
 
-
-
-INSERT INTO `fact_data_snapshot` VALUES (1,'2021-01-20',NULL,NULL,2020,1,'v1','seed','2026-01-20 04:32:22','Annual Report'),(2,'2022-01-20',NULL,NULL,2021,1,'v1','seed','2026-01-20 04:32:22','Annual Report'),(3,'2023-01-20',NULL,NULL,2022,1,'v1','seed','2026-01-20 04:32:22','Annual Report'),(4,'2024-01-20',NULL,NULL,2023,1,'v1','seed','2026-01-20 04:32:22','Annual Report'),(5,'2025-01-20',NULL,NULL,2024,1,'v1','seed','2026-01-20 04:32:22','Annual Report'),(6,'2021-03-31',NULL,NULL,2020,2,'v1','seed','2026-01-20 04:32:22','Annual Report'),(7,'2022-03-31',NULL,NULL,2021,2,'v1','seed','2026-01-20 04:32:22','Annual Report'),(8,'2023-03-31',NULL,NULL,2022,2,'v1','seed','2026-01-20 04:32:22','Annual Report'),(9,'2024-03-31',NULL,NULL,2023,2,'v1','seed','2026-01-20 04:32:22','Annual Report'),(10,'2025-03-31',NULL,NULL,2024,2,'v1','seed','2026-01-20 04:32:22','Annual Report'),(11,'2021-01-05',NULL,NULL,2020,3,'v1','seed','2026-01-20 04:32:22','Annual Report'),(12,'2022-01-05',NULL,NULL,2021,3,'v1','seed','2026-01-20 04:32:22','Annual Report'),(13,'2023-01-05',NULL,NULL,2022,3,'v1','seed','2026-01-20 04:32:22','Annual Report'),(14,'2024-01-05',NULL,NULL,2023,3,'v1','seed','2026-01-20 04:32:22','Annual Report'),(15,'2025-01-05',NULL,NULL,2024,3,'v1','seed','2026-01-20 04:32:22','Annual Report'),(16,'2021-04-15',NULL,NULL,2020,4,'v1','seed','2026-01-20 04:32:22','Annual Report'),(17,'2022-04-15',NULL,NULL,2021,4,'v1','seed','2026-01-20 04:32:22','Annual Report'),(18,'2023-04-15',NULL,NULL,2022,4,'v1','seed','2026-01-20 04:32:22','Annual Report'),(19,'2024-04-15',NULL,NULL,2023,4,'v1','seed','2026-01-20 04:32:22','Annual Report'),(20,'2025-04-15',NULL,NULL,2024,4,'v1','seed','2026-01-20 04:32:22','Annual Report');
-
-
-
-DROP TABLE IF EXISTS dim_data_source;
 --
 -- Table structure for table `fact_financial_year`
 --
@@ -444,4 +438,4 @@ UNLOCK TABLES;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
-
+-- Dump completed on 2026-01-22  1:31:50
